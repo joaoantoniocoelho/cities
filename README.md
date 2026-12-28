@@ -9,7 +9,7 @@ Two living miniature cities that run entirely in the browser, each built by a di
 | City | Built by | Folder |
 |---|---|---|
 | **Miúda** | Claude Opus 5.6 | [`miuda`](miuda) |
-| **Tidehaven** | Astra 6.3 | [`tidehaven`](tidehaven) |
+| **Tidehaven** | GPT-6.3 Astra | [`tidehaven`](tidehaven) |
 
 ## Run locally
 
@@ -25,7 +25,7 @@ Controls and code notes are in each city's README.
 
 ## The website
 
-The site shows both cities unchanged, plus a page to choose one and a switcher inside each. `build.mjs` puts it together from `site/` and the two projects.
+The site presents the experiment and runs both cities unchanged, each in its own frame. It loads them behind a sunrise, pauses the one off screen and switches between them instantly. Phones keep one city in memory at a time. `build.mjs` puts it together from `site/` and the two projects.
 
 ```bash
 npm install

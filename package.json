@@ -8,6 +8,7 @@
     "deploy": "npm run build && cf deploy dist"
   },
   "devDependencies": {
+    "@fontsource-variable/bricolage-grotesque": "^6.0.2",
     "cf": "^1.1.0"
   }
 }
