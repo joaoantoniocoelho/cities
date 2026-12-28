@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#d9d2c4" />
+    <meta name="description" content="Two living cities, each built by a different AI. Pick one and play with it." />
+    <title>Two miniature cities</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect x='3' y='10' width='12' height='19' rx='2' fill='%23e8604c'/><rect x='17' y='4' width='12' height='25' rx='2' fill='%232079e7'/></svg>" />
+    <style>
+      @font-face { font-family: Miuda; src: url(%MIUDA_FONT%) format('woff2'); font-weight: 400 900; font-display: swap; }
+      @font-face { font-family: Tidehaven; src: url(%TIDEHAVEN_FONT%) format('woff2'); font-weight: 200 1000; font-display: swap; }
+      @view-transition { navigation: auto; }
+      * { box-sizing: border-box; }
+      html, body { margin: 0; height: 100%; overflow: hidden; background: #bfc9cc; }
+      h1 { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+      main { display: flex; height: 100dvh; }
+      a { position: relative; flex: 1 1 0; min-width: 0; min-height: 0; overflow: hidden; text-decoration: none; transition: flex-grow .7s cubic-bezier(.2,.8,.2,1); -webkit-tap-highlight-color: transparent; }
+      img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: scale 1.2s cubic-bezier(.2,.8,.2,1); }
+      span { position: absolute; left: clamp(20px, 3.4vw, 52px); top: max(clamp(18px, 3.4vw, 46px), env(safe-area-inset-top)); }
+      b { display: block; font-size: clamp(40px, 6vw, 92px); line-height: 1; letter-spacing: -.03em; }
+      small { display: block; margin-top: .5em; font-size: clamp(15px, 1.35vw, 20px); font-weight: 600; }
+      .miuda { color: #372f45; font-family: Miuda, system-ui, sans-serif; background: #d9d2c4; } .miuda b { font-weight: 600; }
+      .tidehaven { color: #fff; font-family: Tidehaven, system-ui, sans-serif; background: #3aa3cf; } .tidehaven b { font-weight: 900; } .tidehaven small { font-weight: 800; }
+      .tidehaven::after { content: ''; position: absolute; inset: 0 0 auto; height: 40%; background: linear-gradient(#0b5c94b8, transparent); } .tidehaven span { z-index: 1; }
+      a:focus-visible { outline: 4px solid #fff; outline-offset: -8px; }
+      @media (hover: hover) { a:hover { flex-grow: 1.28; } a:hover img { scale: 1.03; } }
+      @media (max-aspect-ratio: 1/1) { main { flex-direction: column; } b { font-size: clamp(38px, 11vw, 80px); } }
+      @media (prefers-reduced-motion: reduce) { a, img { transition: none; } }
+    </style>
+  </head>
+  <body>
+    <h1>Choose a city</h1>
+    <main>
+      <a class="miuda" href="/miuda/"><img src="/img/miuda.webp" alt="" /><span><b>Miúda</b><small>Built by Claude Opus 5.6</small></span></a>
+      <a class="tidehaven" href="/tidehaven/"><img src="/img/tidehaven.webp" alt="" /><span><b>Tidehaven</b><small>Built by Astra 6.3</small></span></a>
+    </main>
+  </body>
+</html>

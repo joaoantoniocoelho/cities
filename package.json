@@ -1,0 +1,13 @@
+{
+  "name": "cities",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "setup": "npm ci --prefix miuda && npm ci --prefix tidehaven",
+    "build": "node build.mjs",
+    "deploy": "npm run build && cf deploy dist"
+  },
+  "devDependencies": {
+    "cf": "^1.1.0"
+  }
+}
